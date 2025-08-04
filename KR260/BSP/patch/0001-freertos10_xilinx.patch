@@ -1,0 +1,21 @@
+diff --git a/ThirdParty/bsp/freertos10_xilinx/data/freertos10_xilinx.tcl b/ThirdParty/bsp/freertos10_xilinx/data/freertos10_xilinx.tcl
+index 1087573a8f..9fb970a30d 100644
+--- a/ThirdParty/bsp/freertos10_xilinx/data/freertos10_xilinx.tcl
++++ b/ThirdParty/bsp/freertos10_xilinx/data/freertos10_xilinx.tcl
+@@ -763,14 +763,13 @@ proc generate {os_handle} {
+ 
+ 
+ 	xput_define $config_file "configUSE_16_BIT_TICKS"		   "0"
+-	xput_define $config_file "configUSE_APPLICATION_TASK_TAG"   "0"
++	xput_define $config_file "configUSE_APPLICATION_TASK_TAG"   "1"
+ 	xput_define $config_file "configUSE_CO_ROUTINES"			"0"
+ 
+ 	set tick_rate [common::get_property CONFIG.tick_rate $os_handle]
+ 	xput_define $config_file "configTICK_RATE_HZ"	 "($tick_rate)"
+ 
+-	set max_priorities [common::get_property CONFIG.max_priorities $os_handle]
+-	xput_define $config_file "configMAX_PRIORITIES"   "($max_priorities)"
++	set max_priorities [common::get_property CONFIG.max_priorities $os_handle] xput_define $config_file "configMAX_PRIORITIES"   "($max_priorities)"
+ 	xput_define $config_file "configMAX_CO_ROUTINE_PRIORITIES" "2"
+ 
+ 	set min_stack [common::get_property CONFIG.minimal_stack_size $os_handle]

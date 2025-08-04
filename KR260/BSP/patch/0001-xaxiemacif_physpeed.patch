@@ -1,0 +1,15 @@
+diff --git a/ThirdParty/sw_services/lwip220/src/lwip-2.2.0/contrib/ports/xilinx/netif/xaxiemacif_physpeed.c b/ThirdParty/sw_services/lwip220/src/lwip-2.2.0/contrib/ports/xilinx/netif/xaxiemacif_physpeed.c
+index fc665e350e..75cb78a2bf 100644
+--- a/ThirdParty/sw_services/lwip220/src/lwip-2.2.0/contrib/ports/xilinx/netif/xaxiemacif_physpeed.c
++++ b/ThirdParty/sw_services/lwip220/src/lwip-2.2.0/contrib/ports/xilinx/netif/xaxiemacif_physpeed.c
+@@ -54,8 +54,8 @@
+ #define TI_PHY_IDENTIFIER 						0x2000
+ #define TI_PHY_DP83867_MODEL					0xA231
+ #define DP83867_RGMII_CLOCK_DELAY_CTRL_MASK		0x0003
+-#define DP83867_RGMII_TX_CLOCK_DELAY_MASK		0x0030
+-#define DP83867_RGMII_RX_CLOCK_DELAY_MASK		0x0003
++#define DP83867_RGMII_TX_CLOCK_DELAY_MASK		0x00A0
++#define DP83867_RGMII_RX_CLOCK_DELAY_MASK		0x000B
+ 
+ /* TI DP83867 PHY Registers */
+ #define DP83867_R32_RGMIICTL1					0x32
