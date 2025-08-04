@@ -25,7 +25,7 @@ help:
 repo:
 	@echo "Cloning embeddedsw repo"
 	git clone  https://github.com/Xilinx/embeddedsw
-	cd embeddedsw && git checkout xlnx_rel_v2022.1 && git apply ../patch/*.patch
+	cd embeddedsw && git checkout xlnx_rel_v2025.1 && git apply ../patch/*.patch
 
 
 clean:
