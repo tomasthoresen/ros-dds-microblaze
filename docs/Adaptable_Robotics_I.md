@@ -465,7 +465,7 @@ On the next reboot, Ubuntu will look for and load any "user-override.dtb" files 
 
 Clone the Linux device tree generator to somewhere on your computer
 ```
-git clone -b xlnx_rel_v2023.1 https://github.com/Xilinx/device-tree-xlnx
+git clone -b xlnx_rel_v2025.1 https://github.com/Xilinx/device-tree-xlnx
 ```
 
 Make a directory called "overlay" and create the following files. I.e.
